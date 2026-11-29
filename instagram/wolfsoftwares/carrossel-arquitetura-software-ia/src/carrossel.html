@@ -33,13 +33,13 @@ h2{font-size:76px;line-height:1.05;font-weight:900;letter-spacing:-2px}
 .code .dots{display:flex;gap:10px;margin-bottom:14px}.code .dots b{width:15px;height:15px;border-radius:50%;background:#2a3d63}
 .code .k{color:var(--cy)}.code .s{color:#ffb257}.code .n{color:#ff6b9a}
 /* s3 */
-.stack{display:flex;gap:22px;margin-top:44px}
+.stack{display:flex;gap:22px;margin-top:36px}
 .ts{flex:none;width:118px;border-radius:24px;background:linear-gradient(180deg,var(--cy),var(--cy2));color:#04122a;display:flex;align-items:center;justify-content:center}
 .ts span{writing-mode:vertical-rl;transform:rotate(180deg);font-weight:900;font-size:34px;letter-spacing:3px;white-space:nowrap}
-.layers{flex:1;display:flex;flex-direction:column;gap:14px}
-.layer{background:var(--card);border:1.5px solid var(--line);border-radius:22px;padding:22px 32px}
+.layers{flex:1;display:flex;flex-direction:column;gap:10px}
+.layer{background:var(--card);border:1.5px solid var(--line);border-radius:22px;padding:16px 32px}
 .layer em{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:22px;color:var(--cy);letter-spacing:2px;font-weight:700}
-.layer h3{font-size:42px;font-weight:800;margin:6px 0 4px;letter-spacing:-.5px}
+.layer h3{font-size:40px;font-weight:800;margin:4px 0 2px;letter-spacing:-.5px}
 .layer p{font-size:27px;color:var(--mut)}
 .layer.hl{border-color:var(--or);background:rgba(255,138,31,.10)}.layer.hl em{color:var(--or)}
 .arrow{text-align:center;color:var(--cy);font-size:26px;font-family:'JetBrains Mono',monospace;line-height:1;margin:-4px 0}
@@ -57,8 +57,8 @@ h2{font-size:76px;line-height:1.05;font-weight:900;letter-spacing:-2px}
 /* s5 */
 .s5{align-items:center;text-align:center}
 .s5 .top{width:100%}
-.hero{width:290px;height:290px;border-radius:50%;border:4px solid var(--cy);box-shadow:0 0 90px rgba(47,200,242,.55);margin:6px 0 40px}
-.acts{width:100%;display:flex;flex-direction:column;gap:16px;margin:40px 0 0;text-align:left}
+.hero{width:230px;height:230px;border-radius:50%;border:4px solid var(--cy);box-shadow:0 0 90px rgba(47,200,242,.55);margin:6px 0 40px}
+.acts{width:100%;display:flex;flex-direction:column;gap:16px;margin:34px 0 0;text-align:left}
 .act{display:flex;align-items:center;gap:24px;background:var(--card);border:1.5px solid var(--line);border-radius:22px;padding:22px 30px;font-size:36px;font-weight:700}
 .act b{flex:none;width:56px;height:56px;border-radius:14px;background:var(--cy);color:#04122a;display:grid;place-items:center;font-size:32px;font-weight:900}
 .btn{margin-top:auto;width:100%;background:linear-gradient(90deg,var(--or),#ffb257);color:#1a0d00;font-weight:900;font-size:46px;padding:34px 20px;border-radius:26px;box-shadow:0 18px 60px rgba(255,138,31,.45)}
@@ -68,12 +68,12 @@ h2{font-size:76px;line-height:1.05;font-weight:900;letter-spacing:-2px}
 <section class="slide" id="s1">
  <div class="top"><div class="brand"><img src="logo-wolf.png"><div>@wolfsoftwares<small>Arquitetura · IA · SaaS</small></div></div><div class="count"><b>01</b>/05</div></div>
  <div class="tag">ARQUITETURA DE SOFTWARE × IA</div>
- <h1>Sua IA escreve código.<br><span class="cy">Quem desenha a arquitetura?</span></h1>
- <p class="sub">O método para transformar prompt em SaaS <b class="or">preciso</b> e pronto para escalar até <b class="or">10k usuários</b>.</p>
+ <h1>Seu software com IA precisa de <span class="cy">arquitetura de verdade.</span></h1>
+ <p class="sub">A <b class="or">Wolf Softwares</b> projeta e desenvolve sistemas sob medida, com <b class="or">precisão</b> e prontos para escalar até <b class="or">10k usuários</b>.</p>
  <div style="margin-top:54px" class="chips">
   <span class="chip"><i></i>TypeScript</span><span class="chip"><i></i>Node.js</span><span class="chip"><i></i>Next.js</span><span class="chip"><i></i>React</span><span class="chip"><i></i>Tailwind</span><span class="chip"><i></i>PostgreSQL</span><span class="chip"><i></i>Prisma</span><span class="chip o"><i></i>Neon</span>
  </div>
- <div class="foot"><span>Salva pra consultar depois</span><div class="swipe">ARRASTA <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></div>
+ <div class="foot"><span>Sistemas sob medida com IA</span><div class="swipe">ARRASTA <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></div>
 </section>
 
 <!-- 2 PROBLEMA + SPEC -->
@@ -93,7 +93,7 @@ h2{font-size:76px;line-height:1.05;font-weight:900;letter-spacing:-2px}
 &nbsp;&nbsp;<span class="k">"dados"</span>: <span class="s">"Prisma + PostgreSQL (Neon)"</span> },<br>
 <span class="k">"sprints"</span>: [{ <span class="k">"id"</span>: <span class="n">1</span>, <span class="k">"nome"</span>: <span class="s">"Auth + RBAC"</span>,<br>
 &nbsp;&nbsp;<span class="k">"risco"</span>: <span class="s">"medio"</span>, <span class="k">"edge_cases"</span>: [<span class="s">"..."</span>] }]</div>
- <div class="foot" style="padding-top:26px"><span>Precisão começa no briefing</span><span class="cy">→</span></div>
+ <div class="foot" style="padding-top:26px"><span>Precisão começa no projeto</span><span class="cy">→</span></div>
 </section>
 
 <!-- 3 STACK -->
@@ -113,19 +113,19 @@ h2{font-size:76px;line-height:1.05;font-weight:900;letter-spacing:-2px}
    <div class="layer hl"><em>04 · BANCO</em><h3>PostgreSQL no Neon</h3><p>Escala sob demanda, branches por ambiente</p></div>
   </div>
  </div>
- <div class="foot" style="padding-top:30px"><span>A IA gera dentro do contrato</span><span class="cy">→</span></div>
+ <div class="foot" style="padding-top:22px"><span>A IA gera dentro do contrato</span><span class="cy">→</span></div>
 </section>
 
 <!-- 4 FLUXO -->
 <section class="slide" id="s4">
  <div class="top"><div class="brand"><img src="logo-wolf.png"><div>@wolfsoftwares<small>Arquitetura · IA · SaaS</small></div></div><div class="count"><b>04</b>/05</div></div>
- <div class="tag">O MÉTODO</div>
- <h2>Do prompt ao deploy em <span class="or">5 passos</span></h2>
+ <div class="tag">O MÉTODO WOLF</div>
+ <h2>Como a Wolf entrega seu sistema em <span class="or">5 passos</span></h2>
  <div class="steps">
   <div class="step"><div class="num">1</div><div><h3>Spec em JSON</h3><p>Stack, features, riscos e edge cases</p></div></div>
   <div class="step"><div class="num">2</div><div><h3>Sprints com pré-requisitos</h3><p>Entregas pequenas e verificáveis</p></div></div>
-  <div class="step"><div class="num">3</div><div><h3>IA gera o código</h3><p>Dentro das camadas definidas</p></div></div>
-  <div class="step"><div class="num">4</div><div><h3>Você revisa</h3><p>Tipos, testes e regras de negócio</p></div></div>
+  <div class="step"><div class="num">3</div><div><h3>IA acelera o código</h3><p>Dentro das camadas definidas</p></div></div>
+  <div class="step"><div class="num">4</div><div><h3>Revisão e testes</h3><p>Tipos, testes e regras de negócio</p></div></div>
   <div class="step"><div class="num">5</div><div><h3>Deploy e escala</h3><p>Next.js + Neon prontos pra crescer</p></div></div>
  </div>
  <div class="tiles">
@@ -139,12 +139,12 @@ h2{font-size:76px;line-height:1.05;font-weight:900;letter-spacing:-2px}
 <section class="slide s5" id="s5">
  <div class="top"><div class="brand"><img src="logo-wolf.png"><div>@wolfsoftwares<small>Arquitetura · IA · SaaS</small></div></div><div class="count"><b>05</b>/05</div></div>
  <img class="hero" src="logo-wolf.png">
- <h2>Quer uma arquitetura com IA que <span class="cy">escala?</span></h2>
+ <h2>Vamos tirar seu <span class="cy">sistema do papel?</span></h2><p class="sub" style="font-size:32px;margin-top:20px">Sistemas de gestão, SaaS e automações sob medida.</p>
  <div class="acts">
-  <div class="act"><b>1</b>Segue <span class="cy">@wolfsoftwares</span></div>
-  <div class="act"><b>2</b>Salva este carrossel</div>
-  <div class="act"><b>3</b>Comenta <span class="or">ARQUITETURA</span></div>
+  <div class="act"><b>1</b>Chame <span class="cy">@wolfsoftwares</span> no direct</div>
+  <div class="act"><b>2</b>Conte a ideia do seu projeto</div>
+  <div class="act"><b>3</b>Receba uma <span class="or">proposta sob medida</span></div>
  </div>
- <div class="btn">CHAMA NO DIRECT 🐺</div>
+ <div class="btn">SOLICITAR ORÇAMENTO 🐺</div>
 </section>
 </body></html>
