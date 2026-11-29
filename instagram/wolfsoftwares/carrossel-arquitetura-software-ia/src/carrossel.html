@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Carrossel Wolf Softwares</title>
+<style>
+:root{--bg:#07122b;--bg2:#0c1f45;--cy:#2fc8f2;--cy2:#1b86b8;--or:#ff8a1f;--tx:#eaf4ff;--mut:#8fa6c7;--card:rgba(20,48,96,.55);--line:rgba(47,200,242,.28)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#000;font-family:'Inter',sans-serif;color:var(--tx)}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;padding:84px 84px 96px;display:flex;flex-direction:column;
+ background:radial-gradient(900px 700px at 85% 8%,rgba(47,200,242,.20),transparent 60%),radial-gradient(800px 700px at 0% 100%,rgba(255,138,31,.12),transparent 60%),linear-gradient(160deg,var(--bg2),var(--bg) 60%)}
+.slide:before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:60px 60px;opacity:.13;mask-image:radial-gradient(circle at 70% 20%,#000,transparent 75%);-webkit-mask-image:radial-gradient(circle at 70% 20%,#000,transparent 75%)}
+.slide>*{position:relative}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:56px}
+.brand{text-align:left;display:flex;align-items:center;gap:18px;font-weight:700;font-size:30px;letter-spacing:.2px}
+.brand img{width:68px;height:68px;border-radius:50%;border:2px solid var(--cy);box-shadow:0 0 28px rgba(47,200,242,.45)}
+.brand small{display:block;font-weight:500;font-size:20px;color:var(--mut)}
+.count{font-family:'JetBrains Mono',monospace;font-size:26px;color:var(--mut)}.count b{color:var(--cy)}
+.tag{display:inline-block;align-self:flex-start;font-family:'JetBrains Mono',monospace;font-size:24px;font-weight:700;letter-spacing:2px;color:var(--cy);border:2px solid var(--cy);border-radius:999px;padding:10px 26px;margin-bottom:34px;background:rgba(47,200,242,.08)}
+h1{font-size:104px;line-height:1.02;font-weight:900;letter-spacing:-3px}
+h2{font-size:76px;line-height:1.05;font-weight:900;letter-spacing:-2px}
+.cy{color:var(--cy)}.or{color:var(--or)}
+.sub{font-size:38px;line-height:1.35;color:#c5d6ee;margin-top:34px}
+.foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:26px;color:var(--mut);font-weight:600}
+.swipe{display:flex;align-items:center;gap:14px;color:var(--or);font-weight:800;font-size:30px}
+.swipe svg{width:56px;height:56px}
+.chips{display:flex;flex-wrap:wrap;gap:12px}
+.chip{font-family:'JetBrains Mono',monospace;font-weight:700;font-size:23px;padding:10px 20px;border-radius:12px;background:var(--card);border:1.5px solid var(--line);color:var(--tx)}
+.chip i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:10px;background:var(--cy)}
+.chip.o i{background:var(--or)}
+/* s2 */
+.bad{display:flex;flex-direction:column;gap:18px;margin:38px 0 34px}
+.bad div{display:flex;gap:22px;align-items:center;font-size:35px;font-weight:700;background:var(--card);border:1.5px solid rgba(255,138,31,.4);border-radius:20px;padding:22px 28px}
+.bad span{flex:none;width:46px;height:46px;border-radius:50%;background:var(--or);color:#07122b;display:grid;place-items:center;font-weight:900;font-size:28px}
+.code{background:#050c1e;border:1.5px solid var(--line);border-radius:22px;padding:28px 34px;font-family:'JetBrains Mono',monospace;font-size:27px;line-height:1.5;color:#9fb6d8;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+.code .dots{display:flex;gap:10px;margin-bottom:14px}.code .dots b{width:15px;height:15px;border-radius:50%;background:#2a3d63}
+.code .k{color:var(--cy)}.code .s{color:#ffb257}.code .n{color:#ff6b9a}
+/* s3 */
+.stack{display:flex;gap:22px;margin-top:44px}
+.ts{flex:none;width:118px;border-radius:24px;background:linear-gradient(180deg,var(--cy),var(--cy2));color:#04122a;display:flex;align-items:center;justify-content:center}
+.ts span{writing-mode:vertical-rl;transform:rotate(180deg);font-weight:900;font-size:34px;letter-spacing:3px;white-space:nowrap}
+.layers{flex:1;display:flex;flex-direction:column;gap:14px}
+.layer{background:var(--card);border:1.5px solid var(--line);border-radius:22px;padding:22px 32px}
+.layer em{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:22px;color:var(--cy);letter-spacing:2px;font-weight:700}
+.layer h3{font-size:42px;font-weight:800;margin:6px 0 4px;letter-spacing:-.5px}
+.layer p{font-size:27px;color:var(--mut)}
+.layer.hl{border-color:var(--or);background:rgba(255,138,31,.10)}.layer.hl em{color:var(--or)}
+.arrow{text-align:center;color:var(--cy);font-size:26px;font-family:'JetBrains Mono',monospace;line-height:1;margin:-4px 0}
+/* s4 */
+.steps{display:flex;flex-direction:column;gap:0;margin:36px 0 30px;position:relative}
+.steps:before{content:"";position:absolute;left:35px;top:40px;bottom:40px;width:4px;background:linear-gradient(var(--cy),var(--or));opacity:.7}
+.step{display:flex;gap:30px;align-items:center;padding:12px 0}
+.step .num{flex:none;width:74px;height:74px;border-radius:50%;background:var(--bg);border:4px solid var(--cy);display:grid;place-items:center;font-weight:900;font-size:34px;color:var(--cy);z-index:1}
+.step:last-child .num{border-color:var(--or);color:var(--or)}
+.step h3{font-size:40px;font-weight:800}.step p{font-size:26px;color:var(--mut);margin-top:2px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:auto}
+.tile{background:var(--card);border:1.5px solid var(--line);border-radius:22px;padding:24px 22px}
+.tile b{display:block;font-size:54px;font-weight:900;color:var(--cy);letter-spacing:-1.5px}.tile:nth-child(2) b{color:var(--or)}
+.tile span{font-size:23px;color:#c5d6ee;line-height:1.3;display:block;margin-top:4px}
+/* s5 */
+.s5{align-items:center;text-align:center}
+.s5 .top{width:100%}
+.hero{width:290px;height:290px;border-radius:50%;border:4px solid var(--cy);box-shadow:0 0 90px rgba(47,200,242,.55);margin:6px 0 40px}
+.acts{width:100%;display:flex;flex-direction:column;gap:16px;margin:40px 0 0;text-align:left}
+.act{display:flex;align-items:center;gap:24px;background:var(--card);border:1.5px solid var(--line);border-radius:22px;padding:22px 30px;font-size:36px;font-weight:700}
+.act b{flex:none;width:56px;height:56px;border-radius:14px;background:var(--cy);color:#04122a;display:grid;place-items:center;font-size:32px;font-weight:900}
+.btn{margin-top:auto;width:100%;background:linear-gradient(90deg,var(--or),#ffb257);color:#1a0d00;font-weight:900;font-size:46px;padding:34px 20px;border-radius:26px;box-shadow:0 18px 60px rgba(255,138,31,.45)}
+</style></head><body>
+
+<!-- 1 CAPA -->
+<section class="slide" id="s1">
+ <div class="top"><div class="brand"><img src="logo-wolf.png"><div>@wolfsoftwares<small>Arquitetura · IA · SaaS</small></div></div><div class="count"><b>01</b>/05</div></div>
+ <div class="tag">ARQUITETURA DE SOFTWARE × IA</div>
+ <h1>Sua IA escreve código.<br><span class="cy">Quem desenha a arquitetura?</span></h1>
+ <p class="sub">O método para transformar prompt em SaaS <b class="or">preciso</b> e pronto para escalar até <b class="or">10k usuários</b>.</p>
+ <div style="margin-top:54px" class="chips">
+  <span class="chip"><i></i>TypeScript</span><span class="chip"><i></i>Node.js</span><span class="chip"><i></i>Next.js</span><span class="chip"><i></i>React</span><span class="chip"><i></i>Tailwind</span><span class="chip"><i></i>PostgreSQL</span><span class="chip"><i></i>Prisma</span><span class="chip o"><i></i>Neon</span>
+ </div>
+ <div class="foot"><span>Salva pra consultar depois</span><div class="swipe">ARRASTA <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></div>
+</section>
+
+<!-- 2 PROBLEMA + SPEC -->
+<section class="slide" id="s2">
+ <div class="top"><div class="brand"><img src="logo-wolf.png"><div>@wolfsoftwares<small>Arquitetura · IA · SaaS</small></div></div><div class="count"><b>02</b>/05</div></div>
+ <div class="tag">O ERRO MAIS CARO</div>
+ <h2>IA sem arquitetura é <span class="or">retrabalho</span> com juros</h2>
+ <div class="bad">
+  <div><span>✕</span>Prompt solto = código solto</div>
+  <div><span>✕</span>Sem contrato = refaz tudo</div>
+  <div><span>✕</span>Sem camadas = não escala</div>
+ </div>
+ <h2 style="font-size:54px;margin-bottom:24px"><span class="cy">Spec primeiro.</span> Código depois.</h2>
+<div class="code"><div class="dots"><b></b><b></b><b></b></div>
+<span class="k">"stack"</span>: { <span class="k">"linguagem"</span>: <span class="s">"TypeScript"</span>,<br>
+&nbsp;&nbsp;<span class="k">"app"</span>: <span class="s">"Next.js + Node.js"</span>,<br>
+&nbsp;&nbsp;<span class="k">"dados"</span>: <span class="s">"Prisma + PostgreSQL (Neon)"</span> },<br>
+<span class="k">"sprints"</span>: [{ <span class="k">"id"</span>: <span class="n">1</span>, <span class="k">"nome"</span>: <span class="s">"Auth + RBAC"</span>,<br>
+&nbsp;&nbsp;<span class="k">"risco"</span>: <span class="s">"medio"</span>, <span class="k">"edge_cases"</span>: [<span class="s">"..."</span>] }]</div>
+ <div class="foot" style="padding-top:26px"><span>Precisão começa no briefing</span><span class="cy">→</span></div>
+</section>
+
+<!-- 3 STACK -->
+<section class="slide" id="s3">
+ <div class="top"><div class="brand"><img src="logo-wolf.png"><div>@wolfsoftwares<small>Arquitetura · IA · SaaS</small></div></div><div class="count"><b>03</b>/05</div></div>
+ <div class="tag">A STACK</div>
+ <h2>1 linguagem. <span class="cy">4 camadas.</span></h2>
+ <div class="stack">
+  <div class="ts"><span>TYPESCRIPT PONTA A PONTA</span></div>
+  <div class="layers">
+   <div class="layer"><em>01 · INTERFACE</em><h3>Next.js + React + Tailwind</h3><p>SSR rápido, UI consistente, SEO que converte</p></div>
+   <div class="arrow">▼ tipos compartilhados</div>
+   <div class="layer"><em>02 · API</em><h3>Node.js</h3><p>Regras de negócio, auth JWT e RBAC</p></div>
+   <div class="arrow">▼ queries tipadas</div>
+   <div class="layer"><em>03 · ACESSO A DADOS</em><h3>Prisma ORM</h3><p>Schema único, migrations versionadas</p></div>
+   <div class="arrow">▼ conexão serverless</div>
+   <div class="layer hl"><em>04 · BANCO</em><h3>PostgreSQL no Neon</h3><p>Escala sob demanda, branches por ambiente</p></div>
+  </div>
+ </div>
+ <div class="foot" style="padding-top:30px"><span>A IA gera dentro do contrato</span><span class="cy">→</span></div>
+</section>
+
+<!-- 4 FLUXO -->
+<section class="slide" id="s4">
+ <div class="top"><div class="brand"><img src="logo-wolf.png"><div>@wolfsoftwares<small>Arquitetura · IA · SaaS</small></div></div><div class="count"><b>04</b>/05</div></div>
+ <div class="tag">O MÉTODO</div>
+ <h2>Do prompt ao deploy em <span class="or">5 passos</span></h2>
+ <div class="steps">
+  <div class="step"><div class="num">1</div><div><h3>Spec em JSON</h3><p>Stack, features, riscos e edge cases</p></div></div>
+  <div class="step"><div class="num">2</div><div><h3>Sprints com pré-requisitos</h3><p>Entregas pequenas e verificáveis</p></div></div>
+  <div class="step"><div class="num">3</div><div><h3>IA gera o código</h3><p>Dentro das camadas definidas</p></div></div>
+  <div class="step"><div class="num">4</div><div><h3>Você revisa</h3><p>Tipos, testes e regras de negócio</p></div></div>
+  <div class="step"><div class="num">5</div><div><h3>Deploy e escala</h3><p>Next.js + Neon prontos pra crescer</p></div></div>
+ </div>
+ <div class="tiles">
+  <div class="tile"><b>10k</b><span>usuários como meta de projeto</span></div>
+  <div class="tile"><b>100%</b><span>tipado em TypeScript</span></div>
+  <div class="tile"><b>↑</b><span>alta conversão com UX veloz</span></div>
+ </div>
+</section>
+
+<!-- 5 CTA -->
+<section class="slide s5" id="s5">
+ <div class="top"><div class="brand"><img src="logo-wolf.png"><div>@wolfsoftwares<small>Arquitetura · IA · SaaS</small></div></div><div class="count"><b>05</b>/05</div></div>
+ <img class="hero" src="logo-wolf.png">
+ <h2>Quer uma arquitetura com IA que <span class="cy">escala?</span></h2>
+ <div class="acts">
+  <div class="act"><b>1</b>Segue <span class="cy">@wolfsoftwares</span></div>
+  <div class="act"><b>2</b>Salva este carrossel</div>
+  <div class="act"><b>3</b>Comenta <span class="or">ARQUITETURA</span></div>
+ </div>
+ <div class="btn">CHAMA NO DIRECT 🐺</div>
+</section>
+</body></html>
