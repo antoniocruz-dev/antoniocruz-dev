@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:transparent}svg{display:block}</style></head><body>
+<svg id="s" xmlns="http://www.w3.org/2000/svg" width="2400" height="800" viewBox="0 0 2400 800"></svg>
+<script>
+const SYM=__SYM__;const P=new URLSearchParams(location.search);const ONLY=P.get('mode')==='symbol';
+const NS='http://www.w3.org/2000/svg',s=document.getElementById('s');
+const [bx,by,bw,bh]=SYM.bbox;const S=(ONLY?900:640)/bh;
+if(ONLY){s.setAttribute('width',1000);s.setAttribute('height',1000);s.setAttribute('viewBox','0 0 1000 1000')}
+s.innerHTML=`<defs><clipPath id="wc"><path d="${SYM.sil}"/></clipPath>
+<linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#9fe4ff"/></linearGradient>
+<linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#ff8a1f"/><stop offset="1" stop-color="#2fc8f2"/></linearGradient></defs>
+<g transform="translate(${(ONLY?500:380)-(bx+bw/2)*S} ${(ONLY?500:400)-(by+bh/2)*S}) scale(${S})"><g clip-path="url(#wc)"><rect x="${bx}" y="${by}" width="${bw}" height="${bh}" fill="#0a1736"/>${SYM.polys}</g></g>
+${ONLY?'':`<text x="760" y="470" font-family="Inter Display,Inter" font-weight="900" font-size="300" letter-spacing="20" fill="url(#tg)">WOLF</text>
+<text x="768" y="590" font-family="Inter Display,Inter" font-weight="800" font-size="118" letter-spacing="26" fill="#2fc8f2">SOFTWARES</text>
+<rect x="772" y="632" width="1240" height="12" rx="6" fill="url(#bar)"/>`}`;
+window.ready=document.fonts.load('900 100px "Inter Display"').then(()=>document.fonts.load('800 60px "Inter Display"'));
+</script></body></html>
