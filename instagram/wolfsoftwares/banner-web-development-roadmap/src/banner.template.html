@@ -1,0 +1,108 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Web Development Roadmap · Wolf Softwares</title>
+<style>
+:root{--bg:#07122b;--cy:#2fc8f2;--or:#ff8a1f;--tx:#eaf4ff;--mut:#8fa6c7;--card:rgba(18,44,92,.62);--line:rgba(47,200,242,.3);--row:rgba(4,11,28,.72);--ln:#8fd9f5}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#000;font-family:'Inter',sans-serif;color:var(--tx)}
+#cv{width:1080px;height:1350px;position:relative;overflow:hidden;padding:26px 20px 24px;display:flex;flex-direction:column;justify-content:space-between;
+ background:radial-gradient(800px 600px at 50% 0%,rgba(47,200,242,.22),transparent 65%),radial-gradient(700px 600px at 0% 100%,rgba(255,138,31,.10),transparent 60%),linear-gradient(170deg,#0c1f45,var(--bg) 55%,#050c1e)}
+#cv:before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:60px 60px;opacity:.10}
+#cv>*{position:relative;z-index:1}
+#lines{position:absolute!important;inset:0;z-index:0!important;pointer-events:none}
+.hero{display:flex;flex-direction:column;align-items:center}
+.hero svg{width:150px;height:118px;filter:drop-shadow(0 0 22px rgba(47,200,242,.7));margin-bottom:-6px}
+.title{width:640px;text-align:center;padding:12px 0 16px;border-radius:34px;border:2.5px solid var(--cy);background:linear-gradient(180deg,#0f3470,#08193d);box-shadow:0 0 50px rgba(47,200,242,.35),inset 0 0 30px rgba(47,200,242,.12)}
+.title b{display:block;font-family:'Inter Display';font-weight:800;font-size:58px;line-height:1.05;letter-spacing:-1.5px}
+.title i{display:block;font-style:normal;font-family:'Inter Display';font-weight:900;font-size:88px;line-height:1;letter-spacing:-2.5px;background:linear-gradient(90deg,#2fc8f2,#9fe8ff);-webkit-background-clip:text;color:transparent}
+.pills{display:flex;justify-content:space-between;padding:0 4px}
+.pill{width:470px;height:92px;border-radius:46px;display:flex;align-items:center;justify-content:center;gap:22px;border:2.5px solid;font-family:'Inter Display';box-shadow:0 0 34px var(--g)}
+.pill b{font-size:40px;font-weight:800;line-height:1;display:block}.pill small{font-size:28px;font-weight:500;display:block;color:#cfe3fa;margin-top:2px}
+.pill.f{border-color:var(--cy);--g:rgba(47,200,242,.28);background:linear-gradient(180deg,rgba(47,200,242,.28),rgba(47,200,242,.08))}
+.pill.b{border-color:var(--or);--g:rgba(255,138,31,.26);background:linear-gradient(180deg,rgba(255,138,31,.30),rgba(255,138,31,.08))}
+.pill svg{width:62px;height:62px}
+.cols{display:flex;gap:14px}
+.col{border-radius:22px;border:1.5px solid var(--line);background:var(--card);padding-bottom:12px;overflow:hidden}
+.col h3{height:72px;display:flex;align-items:center;justify-content:center;text-align:center;font-family:'Inter Display';font-weight:800;font-size:25px;line-height:1.1;padding:0 8px;background:linear-gradient(180deg,var(--c1),var(--c2));border-bottom:2px solid var(--c1)}
+.rows{display:flex;flex-direction:column;gap:10px;padding:14px 10px 0}
+.row{display:flex;align-items:center;gap:9px;height:56px;padding:0 8px;border-radius:14px;background:var(--row);border:1px solid rgba(255,255,255,.07);font-weight:700;font-size:20px;white-space:nowrap}
+.row img{width:32px;height:32px;flex:none}.z{transform:scale(1.35)}.inv{filter:brightness(0) invert(1)}
+.c-blue{--c1:rgba(78,120,255,.55);--c2:rgba(78,120,255,.18)}.c-cy{--c1:rgba(47,200,242,.55);--c2:rgba(47,200,242,.16)}.c-or{--c1:rgba(255,138,31,.55);--c2:rgba(255,138,31,.16)}.c-am{--c1:rgba(255,196,87,.5);--c2:rgba(255,196,87,.14)}.c-vi{--c1:rgba(140,118,255,.55);--c2:rgba(140,118,255,.18)}
+.add{align-self:center;display:flex;align-items:center;gap:18px;padding:0 44px;height:70px;border-radius:35px;border:2.5px solid var(--c1);background:linear-gradient(180deg,rgba(140,118,255,.38),rgba(140,118,255,.12));font-family:'Inter Display';font-weight:800;font-size:38px;box-shadow:0 0 34px rgba(140,118,255,.3)}
+.add svg{width:44px;height:44px}
+.cards{display:flex;gap:14px}
+.card{border-radius:22px;border:1.5px solid var(--line);background:var(--card);overflow:hidden;display:flex;flex-direction:column}
+.card h3{height:52px;display:flex;align-items:center;justify-content:center;font-family:'Inter Display';font-weight:800;font-size:25px;background:linear-gradient(180deg,var(--c1),var(--c2))}
+.card .bd{flex:1;display:flex;align-items:center;justify-content:space-around;padding:12px 8px;gap:8px}
+.it{display:flex;flex-direction:column;align-items:center;gap:6px;font-weight:700;font-size:23px}.it img,.it svg{width:52px;height:52px}
+.sep{width:1.5px;align-self:stretch;background:rgba(255,255,255,.16)}
+.next{border-radius:26px;border:1.5px solid var(--line);background:linear-gradient(180deg,rgba(140,118,255,.2),rgba(18,44,92,.55));padding:0 16px 16px;display:flex;flex-direction:column;align-items:center}
+.next .np{margin-top:-1px;display:flex;align-items:center;gap:14px;height:56px;padding:0 34px;border-radius:0 0 28px 28px;background:linear-gradient(180deg,rgba(140,118,255,.55),rgba(140,118,255,.25));font-family:'Inter Display';font-weight:800;font-size:34px}
+.np svg{width:36px;height:36px}
+.steps{display:flex;align-items:center;gap:12px;margin-top:14px;width:100%}
+.step{flex:1;height:84px;display:flex;align-items:center;gap:10px;padding:0 10px;border-radius:16px;background:var(--row);border:1px solid rgba(255,255,255,.1);font-weight:700;font-size:20px;line-height:1.15;white-space:nowrap}
+.step svg{width:40px;height:40px;flex:none}
+.ar{color:var(--or);font-size:30px;font-weight:900}
+.foot{display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:22px;color:var(--mut)}
+.foot .br{display:flex;align-items:center;gap:14px;color:var(--tx);font-size:24px}
+.foot img{width:46px;height:46px;border-radius:50%;border:2px solid var(--cy);box-shadow:0 0 18px rgba(47,200,242,.5)}
+.foot .h{color:var(--cy)}
+</style></head><body>
+<div id="cv">
+<svg id="lines" xmlns="http://www.w3.org/2000/svg" width="1080" height="1350"></svg>
+<div class="hero"><svg viewBox="__VB__" id="wolf"></svg><div class="title" id="title"><b>Web Development</b><i>Roadmap</i></div></div>
+
+<div class="pills">
+ <div class="pill f" id="front"><svg viewBox="0 0 64 64" fill="none" stroke="#2fc8f2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="8" width="52" height="36" rx="5"/><path d="M24 52h16M32 44v8"/><path d="M26 20l-7 8 7 8M38 20l7 8-7 8M35 18l-6 20"/></svg><div><b>Frontend</b><small>(Client Side)</small></div></div>
+ <div class="pill b" id="back"><svg viewBox="0 0 64 64" fill="none" stroke="#ff8a1f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="8" width="52" height="20" rx="5"/><rect x="6" y="34" width="52" height="20" rx="5"/><path d="M16 18h.1M16 44h.1M26 18h.1M26 44h.1M40 18h12M40 44h12"/></svg><div><b>Backend</b><small>(Server Side)</small></div></div>
+</div>
+
+<div class="cols">
+ <div class="col c-blue" id="c1" style="flex:252"><h3>Fundamentals</h3><div class="rows"><div class="row"><img src="icons/html5-original.svg">HTML</div><div class="row"><img src="icons/css3-original.svg">CSS</div><div class="row"><img src="icons/javascript-original.svg">JavaScript</div></div></div>
+ <div class="col c-cy" id="c2" style="flex:250"><h3>Libraries /<br>Frameworks</h3><div class="rows"><div class="row"><img src="icons/react-original.svg">React</div><div class="row"><img class="inv" src="icons/nextjs-plain.svg">Next.js</div><div class="row"><img src="icons/tailwindcss-original.svg">Tailwind CSS</div></div></div>
+ <div class="col c-or" id="c3" style="flex:215"><h3>Tools</h3><div class="rows"><div class="row"><img src="icons/vscode-original.svg">VS Code</div><div class="row"><img src="icons/git-original.svg">Git</div><div class="row"><img class="inv" src="icons/github-original.svg">GitHub</div></div></div>
+ <div class="col c-am" id="c4" style="flex:235"><h3>Language &amp;<br>Framework</h3><div class="rows"><div class="row"><img src="icons/nodejs-original.svg">Node.js</div><div class="row"><img class="inv" src="icons/express-original.svg">Express</div></div></div>
+ <div class="col c-vi" id="c5" style="flex:247"><h3>Database</h3><div class="rows"><div class="row"><img class="z" src="icons/mongodb-original.svg">MongoDB</div><div class="row"><img src="icons/postgresql-original.svg">PostgreSQL</div></div></div>
+</div>
+
+<div class="add c-vi" id="add"><svg viewBox="0 0 48 48" fill="none" stroke="#c9bfff" stroke-width="4" stroke-linecap="round"><circle cx="24" cy="24" r="8"/><g id="teeth"><path d="M24 4v7M24 37v7M4 24h7M37 24h7M9.9 9.9l5 5M33.1 33.1l5 5M9.9 38.1l5-5M33.1 14.9l5-5"/></g></svg>Additional Skills</div>
+
+<div class="cards">
+ <div class="card c-cy" id="k1" style="flex:272"><h3>Version Control</h3><div class="bd"><div class="it"><img src="icons/git-original.svg">Git</div></div></div>
+ <div class="card c-am" id="k2" style="flex:230"><h3>APIs</h3><div class="bd"><div class="it"><svg viewBox="0 0 64 64" fill="none" stroke="#7fd4ff" stroke-width="4" stroke-linejoin="round"><path d="M18 50a12 12 0 0 1-1-24 16 16 0 0 1 30-3 13 13 0 0 1 1 27z"/><text x="32" y="43" text-anchor="middle" font-family="Inter" font-weight="900" font-size="15" fill="#7fd4ff" stroke="none">API</text></svg>REST APIs</div></div></div>
+ <div class="card c-or" id="k3" style="flex:312"><h3>Deployment</h3><div class="bd"><div class="it"><img class="inv" src="icons/vercel-original.svg">Vercel</div><div class="sep"></div><div class="it"><img class="z" src="icons/netlify-original.svg">Netlify</div></div></div>
+ <div class="card c-vi" id="k4" style="flex:330"><h3>Other Useful Skills</h3><div class="bd"><div class="it"><img src="icons/typescript-original.svg">TypeScript</div><div class="sep"></div><div class="it"><img class="z" src="icons/docker-original.svg">Docker</div></div></div>
+</div>
+
+<div class="next" id="next"><div class="np"><svg viewBox="0 0 48 48" fill="none" stroke="#c9bfff" stroke-width="4" stroke-linecap="round"><circle cx="22" cy="26" r="16"/><circle cx="22" cy="26" r="8"/><path d="M22 26L40 8M34 6v8h8"/></svg>Next Steps</div>
+ <div class="steps">
+  <div class="step"><svg viewBox="0 0 64 64" fill="none" stroke="#2fc8f2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="12" width="44" height="30" rx="4"/><path d="M4 52h56M26 20l-6 7 6 7M38 20l6 7-6 7"/></svg>Build<br>Projects</div><span class="ar">→</span>
+  <div class="step"><svg viewBox="0 0 64 64" fill="none" stroke="#2fc8f2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="10" width="52" height="44" rx="5"/><path d="M6 22h52M14 16h.1M22 16h.1M16 32h14M16 40h24M42 30h8v12h-8z"/></svg>Create a<br>Portfolio</div><span class="ar">→</span>
+  <div class="step"><svg viewBox="0 0 64 64" fill="none" stroke="#ff8a1f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="18" width="52" height="36" rx="5"/><path d="M22 18v-6h20v6M6 34h52M28 34v6h8v-6"/></svg>Apply for<br>Jobs / Freelance</div><span class="ar">→</span>
+  <div class="step"><svg viewBox="0 0 64 64" fill="none" stroke="#2fc8f2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 54V38h10v16M24 54V28h10v26M40 54V20h10v34M8 22l14-8 10 6 22-14M44 6h10v10"/></svg>Keep<br>Learning</div>
+ </div>
+</div>
+
+<div class="foot"><div class="br"><img src="logo-wolf.png">Wolf Softwares</div><div class="h">@wolfsoftwares</div></div>
+</div>
+<script>
+const SYM=__SYM__;const NS='http://www.w3.org/2000/svg';
+const [bx,by,bw,bh]=SYM.bbox;
+const wolf=document.getElementById('wolf');
+wolf.setAttribute('viewBox',`${bx} ${by} ${bw} ${bh}`);
+wolf.innerHTML=`<defs><clipPath id="wc"><path d="${SYM.sil}"/></clipPath></defs><g clip-path="url(#wc)"><rect x="${bx}" y="${by}" width="${bw}" height="${bh}" fill="#0a1736"/>${SYM.polys}</g>`;
+function draw(){
+ const cv=document.getElementById('cv').getBoundingClientRect(),L=document.getElementById('lines');L.innerHTML='';
+ const g=id=>{const r=document.getElementById(id).getBoundingClientRect();return{x:r.left-cv.left+r.width/2,t:r.top-cv.top,b:r.bottom-cv.top}};
+ const path=(d,arrow)=>{const p=document.createElementNS(NS,'path');p.setAttribute('d',d);p.setAttribute('fill','none');p.setAttribute('stroke','#8fd9f5');p.setAttribute('stroke-width',3.5);p.setAttribute('stroke-linejoin','round');p.setAttribute('stroke-linecap','round');p.setAttribute('opacity',.9);L.appendChild(p);
+  if(arrow){const a=document.createElementNS(NS,'path');a.setAttribute('d',`M${arrow.x-8} ${arrow.y-14}L${arrow.x} ${arrow.y}L${arrow.x+8} ${arrow.y-14}Z`);a.setAttribute('fill','#8fd9f5');L.appendChild(a)}};
+ const fan=(from,tos)=>{const f=g(from),ts=tos.map(g),mid=f.b+(Math.min(...ts.map(t=>t.t))-f.b)/2;ts.forEach(t=>path(`M${f.x} ${f.b}V${mid}H${t.x}V${t.t-12}`,{x:t.x,y:t.t}))};
+ const merge=(froms,to)=>{const fs=froms.map(g),t=g(to),mid=Math.max(...fs.map(f=>f.b))+(t.t-Math.max(...fs.map(f=>f.b)))/2;fs.forEach(f=>path(`M${f.x} ${f.b}V${mid}H${t.x}`));path(`M${t.x} ${mid}V${t.t-12}`,{x:t.x,y:t.t})};
+ // título -> frontend/backend, usando o centro da caixa de título
+ const T=g('title'),fr=g('front'),bk=g('back'),mid=T.b+(fr.t-T.b)/2;
+ [fr,bk].forEach(t=>path(`M${T.x} ${T.b}V${mid}H${t.x}V${t.t-12}`,{x:t.x,y:t.t}));
+ fan('front',['c1','c2','c3']);fan('back',['c4','c5']);
+ merge(['c1','c2','c3','c4','c5'],'add');
+ fan('add',['k1','k2','k3','k4']);
+ merge(['k1','k4'],'next');
+}
+window.ready=document.fonts.load('800 40px "Inter Display"').then(()=>document.fonts.load('900 80px "Inter Display"')).then(()=>document.fonts.load('700 22px Inter')).then(()=>{draw()});
+</script></body></html>
